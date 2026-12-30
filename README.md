@@ -70,6 +70,7 @@ I generally link to a company's Careers/Job's page rather than linking to specif
  * [AOCC](https://developer.amd.com/amd-aocc/)
  * [ROCm](https://rocmdocs.amd.com/en/latest/)
  * Two LLVM teams: work on the AMDGPU backend for graphics and compute 
+ * [Vitis HLS](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html): C/C++ high-level synthesis for FPGAs (Xilinx, including tools from Silexica)
 
 ## [Ampere Computing](https://careers.amperecomputing.com/)
 
@@ -859,11 +860,6 @@ A number of Compiler/PL projects:
 
 * LLVM, MLIR
 
-## [Silexica](https://www.silexica.com/careers/)
-🗺 _Cologne_
-
-* Heterogenous architecture development
-
 ## [SiMa.ai](https://sima.ai/careers/) 🧑‍🎓
 🗺  _San Jose, CA_
 
@@ -1081,11 +1077,6 @@ LLVM-based toolchain for custom AI chips
 🗺 _Tokyo, Japan_
 
 * Static analysis and developer tools for vehicle software.
-
-## [Xilinx](https://careers.xilinx.com/)
-🗺 _Cologne, Germany_
-
-* Compiler for FPGA Systems 
 
 ## [Xanadu](https://www.xanadu.ai/careers/)
 🗺 _Toronto, Canada_
