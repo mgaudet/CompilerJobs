@@ -14,7 +14,7 @@ A listing of compiler, language and runtime teams for people looking for jobs in
 
 ### Contributing
 
-[**Please contribute:**](https://github.com/mgaudet/CompilerJobs/pulls) Pass on projects, teams, companies I've missed. 
+[**Please contribute:**](https://github.com/mgaudet/CompilerJobs/issues) Pass on projects, teams, companies I've missed.
 
 **Feel free to spruce up the description of the work for teams you know about! Many of these are simply stubs**
 
@@ -546,6 +546,7 @@ A variety of projects, a limited subset of which I know about below.
 
 * [PyTorch](https://pytorch.org/)
 * [HHVM](https://hhvm.com/)
+* [WhatsApp](https://www.metacareers.com/jobsearch/?divisions%5B0%5D=WhatsApp) (historically Erlang)
 * [Python (Cinder)](https://github.com/facebookincubator/cinder)
 * LLVM contributions (MLIR, LLDB, ThinLTO, BOLT etc.)
 
@@ -1048,10 +1049,6 @@ LLVM-based toolchain for custom AI chips
 
 * Shader Language development 
 * LLVM 
-
-## [WhatsApp](https://www.whatsapp.com/join)
-
-* Erlang
 
 ## [Wibu-Systems](https://www.wibu.com/us/career.html) 🧑‍🎓
 🗺  _Karlsruhe, Germany_
